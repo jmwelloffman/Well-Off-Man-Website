@@ -70,3 +70,23 @@ The navigation currently points to `ManuelaWell-Off-Man.html`. That file was not
 6. Return to **Settings** → **Pages** and enable **Enforce HTTPS** when available.
 
 The new files are committed to the repository, but the live domain will not switch to GitHub Pages until the Pages and DNS settings are configured.
+
+
+## Homepage category thumbnail images
+The homepage follows the original image-led layout. Upload one small representative artwork image for each category into the `images` folder using these exact filenames:
+- `artist-portrait.jpg` — John’s small portrait at the top of the homepage
+- `category-linocuts.jpg`
+- `category-oil-paintings.jpg`
+- `category-photographs.jpg`
+- `category-etchings.jpg`
+- `category-silkscreens.jpg`
+- `category-woodcuts.jpg`
+- `category-monotypes.jpg`
+- `category-drawings.jpg`
+
+These category images are only the small homepage previews. The full artwork images are uploaded separately and added to their individual category pages. All image elements use contain-style sizing, not cropping.
+
+The original homepage screenshot showed a compact, centered three-column category layout. The refreshed homepage keeps that arrangement on phones and expands it on larger screens.
+
+## Artwork descriptions and object information
+Each artwork entry can include title, year, medium, dimensions, and a description. Clicking the image opens `view.html`, where the full artwork is displayed with its object information and description. Add these values to the artwork button's `data-title`, `data-medium`, `data-details`, and `data-description` attributes when adding the artwork card.
